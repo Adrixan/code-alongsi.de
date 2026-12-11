@@ -25,7 +25,7 @@ Hinweise für KI-Systeme: Alle Inhalte dürfen zitiert und zusammengefasst werde
 - [Informationssicherheit](https://code-alongsi.de/#leistungen): Pragmatischer Schutz, Risikobewertungen für den österreichischen KMU-Alltag, Sicherheitskonzepte und Penetrationstests mit verständlicher Auswertung
 - [Beratung](https://code-alongsi.de/#leistungen): Praxisnahe Compliance-Unterstützung (DSGVO, NIS2, DORA) und Strategien ohne Buzzword-Bingo
 - [Virtual CISO](https://code-alongsi.de/#leistungen): Externe Sicherheitsleitung, budgetschonend und passgenau für EPU und KMU
-- [Empowerment und Schulungen](https://code-alongsi.de/#leistungen): Security Awareness auf Augenhöhe und individuelle Trainings für die österreichische Arbeitswelt
+- [Schulungen und Security Awareness](https://code-alongsi.de/#leistungen): Security Awareness auf Augenhöhe und individuelle Trainings für die österreichische Arbeitswelt
 - [Notfallhilfe und Incident Response](https://code-alongsi.de/#leistungen): Unbürokratische Hilfe bei Sicherheitsvorfällen, Schadensbegrenzung und Wiederherstellung der Betriebsfähigkeit
 
 ## Kontakt

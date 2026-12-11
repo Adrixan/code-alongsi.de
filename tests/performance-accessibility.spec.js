@@ -14,9 +14,9 @@ const ORIGIN = 'https://code-alongsi.de';
 
 test.describe('Content and behaviour', () => {
 
-  test('hero badge and headline are present', async ({ page }) => {
+  test('headline is present without an eyebrow badge', async ({ page }) => {
     await page.goto('/');
-    await expect(page.locator('.hero__badge')).toHaveText('K.I. & IT-Sicherheit? Aber sicher. Mit Code-Alongside');
+    await expect(page.locator('.hero__badge')).toHaveCount(0);
     await expect(page.locator('h1')).toHaveText('Cybersicherheit & KI für den heimischen Mittelstand');
   });
 
