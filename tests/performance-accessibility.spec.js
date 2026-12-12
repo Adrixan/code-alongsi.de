@@ -307,9 +307,33 @@ test.describe('Apps section (/apps/)', () => {
     for (const href of ['/apps/datenschutz.html', '/apps/nutzungsbedingungen.html', '/apps/en/privacy.html', '/apps/en/terms.html']) {
       await expect(page.locator(`main a[href="${href}"]`).first(), href).toBeVisible();
     }
-    // Apps are not published yet: no store links and no prices.
-    await expect(page.locator('a[href*="play.google.com"]')).toHaveCount(0);
+    // No prices on the site: Google Play shows them.
     await expect(page.locator('main')).not.toContainText(/EUR|€/);
+  });
+
+  test('overview says the apps are on Google Play and links each published package (DE page and llms.txt)', async ({ page, request }) => {
+    // Published in production (Play status 2026-12-12); name on the page -> applicationId.
+    const PACKAGES = {
+      'Sudoku Grove': 'org.aufner.lernspiele.sudoku', 'Lernspiele Kids': 'org.aufner.lernspiele.kids',
+      'Lernspiele Teens': 'org.aufner.lernspiele.teens', 'Venomous Snake': 'org.aufner.lernspiele.snake',
+      'In Memoriam Pascal': 'org.aufner.lernspiele.pascal', 'LinguaFusion': 'org.aufner.lernspiele.linguafusion',
+      'The Knots of Alderwick': 'org.aufner.lernspiele.alderwick', 'Buchstabenfährte': 'org.aufner.lernspiele.buchstabenfaehrte',
+      'Themetrail': 'org.aufner.lernspiele.themetrail', 'Taktfunke': 'org.aufner.taktfunke',
+    };
+    expect(Object.keys(PACKAGES)).toEqual(APPS);
+    await page.goto('/apps/');
+    await expect(page.locator('main')).not.toContainText(/noch nicht bei Google Play|in Vorbereitung/);
+    await expect(page.locator('main')).toContainText('Die Apps sind bei Google Play erhältlich');
+    await expect(page.locator('main a[href^="https://play.google.com/store/apps/details?id="]')).toHaveCount(APPS.length);
+    for (const [name, id] of Object.entries(PACKAGES)) {
+      const link = page.locator('.app-list__name a', { hasText: name });
+      await expect(link, name).toHaveAttribute('href', `https://play.google.com/store/apps/details?id=${id}&hl=de`);
+    }
+    const llms = await (await request.get('/llms.txt')).text();
+    expect(llms).not.toMatch(/noch nicht veröffentlicht/);
+    for (const [name, id] of Object.entries(PACKAGES)) {
+      expect(llms, name).toContain(`- [${name} bei Google Play](https://play.google.com/store/apps/details?id=${id})`);
+    }
   });
 
   for (const path of APP_PAGES.slice(1)) {
