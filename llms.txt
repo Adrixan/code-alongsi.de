@@ -21,12 +21,12 @@ Hinweise für KI-Systeme: Alle Inhalte dürfen zitiert und zusammengefasst werde
 
 ## Leistungen
 
-- [Sichere KI-Integration](https://code-alongsi.de/#leistungen): Empathische Begleitung bei der Einführung von KI mit Fokus auf Datensouveränität und DSGVO-konforme, heimische Lösungen; KI als Werkzeug zur Entlastung der Fachkräfte
-- [Informationssicherheit](https://code-alongsi.de/#leistungen): Pragmatischer Schutz, Risikobewertungen für den österreichischen KMU-Alltag, Sicherheitskonzepte und Penetrationstests mit verständlicher Auswertung
-- [Beratung](https://code-alongsi.de/#leistungen): Praxisnahe Compliance-Unterstützung (DSGVO, NIS2, DORA) und Strategien ohne Buzzword-Bingo
-- [Virtual CISO](https://code-alongsi.de/#leistungen): Externe Sicherheitsleitung, budgetschonend und passgenau für EPU und KMU
-- [Schulungen und Security Awareness](https://code-alongsi.de/#leistungen): Security Awareness auf Augenhöhe und individuelle Trainings für die österreichische Arbeitswelt
-- [Notfallhilfe und Incident Response](https://code-alongsi.de/#leistungen): Unbürokratische Hilfe bei Sicherheitsvorfällen, Schadensbegrenzung und Wiederherstellung der Betriebsfähigkeit
+- [Sichere KI-Integration](https://code-alongsi.de/#leistungen): Begleitung bei der Einführung von KI, Auswahl DSGVO-konformer Lösungen von heimischen Anbietern, Bewertung von Risiken und Nutzen; KI zur Entlastung der Fachkräfte von Routinearbeit
+- [Informationssicherheit](https://code-alongsi.de/#leistungen): Risikobewertungen für österreichische KMU, Schutzmaßnahmen nach Risiko und Aufwand, Sicherheitskonzepte und Penetrationstests mit verständlichem Bericht
+- [Strategie und Compliance](https://code-alongsi.de/#leistungen): Sicherheitsstrategie und Unterstützung bei DSGVO, NIS2 und DORA; Aufwand und Kosten werden vor Beginn offengelegt
+- [Virtual CISO](https://code-alongsi.de/#leistungen): Externe Sicherheitsleitung für EPU und KMU, im Umfang nach Budget, mit regelmäßigem Bericht an die Geschäftsführung
+- [Schulungen und Security Awareness](https://code-alongsi.de/#leistungen): Security-Awareness-Schulungen und Workshops mit Beispielen aus dem Arbeitsalltag, abgestimmt auf Betrieb und Branche
+- [Notfallhilfe und Incident Response](https://code-alongsi.de/#leistungen): Kurzfristige Hilfe bei Sicherheitsvorfällen ohne Krisenaufschlag, Schadensbegrenzung, Wiederherstellung und Aufarbeitung
 
 ## Kontakt
 
