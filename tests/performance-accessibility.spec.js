@@ -24,7 +24,7 @@ test.describe('Content and behaviour', () => {
     await page.goto('/');
     const cards = page.locator('.service-card');
     await expect(cards).toHaveCount(6);
-    await expect(page.locator('#service-1-title')).toHaveText('Sichere KI-Integration ohne Sorgen');
+    await expect(page.locator('#service-1-title')).toHaveText('Sichere KI-Integration');
     for (let i = 0; i < 6; i++) {
       await expect(cards.nth(i).locator('.service-card__list li')).toHaveCount(4);
     }

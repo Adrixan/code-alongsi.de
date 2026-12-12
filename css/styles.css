@@ -674,11 +674,6 @@ ol {
     border-top: 1px solid rgba(74, 222, 128, 0.25);
 }
 
-.service-card__icon {
-    color: var(--color-fern);
-    margin-bottom: var(--space-md);
-}
-
 .service-card__title {
     font-size: var(--text-xl);
     margin-bottom: var(--space-md);
