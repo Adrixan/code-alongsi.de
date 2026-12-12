@@ -30,6 +30,20 @@ test.describe('Content and behaviour', () => {
     }
   });
 
+  test('copy names the work without sales slogans (ui-smells R7)', async ({ page, request }) => {
+    const slogans = /Handschlagqualität|Wenn es brennt|Empathische|integraler Bestandteil|Ihr Partner für|auf Augenhöhe|Buzzword|Mehrwert|zukunftsfit/i;
+    for (const path of PAGES) {
+      await page.goto(path);
+      await expect(page.locator('body'), path).not.toContainText(slogans);
+      await expect(page.locator('.footer__tagline'), path).toHaveText('Cybersicherheit und KI-Beratung in Graz');
+    }
+    expect(await (await request.get('/llms.txt')).text()).not.toMatch(slogans);
+    await page.goto('/');
+    for (const meta of ['meta[name="description"]', 'meta[property="og:description"]']) {
+      expect(await page.locator(meta).getAttribute('content'), meta).not.toMatch(/Ihr Partner|Augenhöhe|Praxisnah, transparent/);
+    }
+  });
+
   test('mobile menu opens, closes and toggles inert', async ({ page }) => {
     await page.setViewportSize({ width: 375, height: 667 });
     await page.goto('/');
