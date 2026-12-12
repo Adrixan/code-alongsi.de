@@ -105,7 +105,6 @@
     --radius-md: 8px;
 
     /* Shadows & Effects */
-    --shadow-glass: 0 8px 32px rgba(74, 222, 128, 0.08);
     --shadow-card: 0 4px 24px rgba(0, 0, 0, 0.3);
     --backdrop-glass: blur(8px);
 
@@ -581,7 +580,7 @@ ol {
     align-items: center;
     justify-content: center;
     padding: calc(var(--header-height-mobile) + var(--space-xl)) var(--container-padding) var(--space-xl);
-    background: linear-gradient(135deg, var(--color-void) 0%, rgba(30, 30, 30, 0.8) 100%);
+    background-color: var(--color-void);
     text-align: center;
 }
 
@@ -593,40 +592,6 @@ ol {
 
 .hero__container {
     max-width: 800px;
-}
-
-.hero__badge {
-    display: inline-block;
-    padding: var(--space-sm) var(--space-lg);
-    background-color: rgba(74, 222, 128, 0.08);
-    color: var(--color-fern);
-    border: 1.5px solid rgba(74, 222, 128, 0.25);
-    border-radius: var(--radius-md);
-    font-family: var(--font-heading);
-    font-size: var(--text-lg);
-    font-weight: 600;
-    margin-bottom: var(--space-xl);
-    letter-spacing: 0.02em;
-    box-shadow: 0 0 25px rgba(74, 222, 128, 0.12);
-    animation: pulse 3s infinite ease-in-out;
-}
-
-@media (min-width: 640px) {
-    .hero__badge {
-        font-size: var(--text-2xl);
-        padding: var(--space-md) var(--space-xl);
-    }
-}
-
-@keyframes pulse {
-    0%, 100% {
-        box-shadow: 0 0 15px rgba(74, 222, 128, 0.05);
-        border-color: rgba(74, 222, 128, 0.2);
-    }
-    50% {
-        box-shadow: 0 0 25px rgba(74, 222, 128, 0.2);
-        border-color: rgba(74, 222, 128, 0.4);
-    }
 }
 
 .hero__title {
@@ -703,17 +668,10 @@ ol {
 }
 
 /* Service Card */
+/* Not clickable, so no card surface and no hover lift: a rule separates the items (ui-smells R5) */
 .service-card {
-    background-color: var(--color-slate);
-    padding: var(--space-lg);
-    border: 1px solid rgba(74, 222, 128, 0.1);
-    transition: all var(--transition-base);
-}
-
-.service-card:hover {
-    border-color: rgba(74, 222, 128, 0.3);
-    box-shadow: var(--shadow-glass);
-    transform: translateY(-4px);
+    padding-top: var(--space-lg);
+    border-top: 1px solid rgba(74, 222, 128, 0.25);
 }
 
 .service-card__icon {
