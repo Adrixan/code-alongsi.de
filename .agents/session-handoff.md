@@ -1,8 +1,9 @@
 # Session Handoff
 
-*Updated: 2026-11-19 (session stopped by Peter, all work done and live at `74a4d55`)*
+*Updated: 2026-12-12 (ui-smells release, live at `be50879`)*
 
 ## Trajectory
+2026-12-12 (release agent R1, Peter's go "Proceed with release of all ui changes for all projects"): merged `fix/ui-smells-2026-12-11` (`092af6f`: hero eyebrow badge and pulse removed, flat hero, service cards without panel surface and hover, "Schulungen & Security Awareness", sitemap lastmod `/` 2026-12-11) into `main` as `be50879`; 53/53 tests; deployed 2026-12-12 04:08 UTC: 4 files uploaded, 27/27 checksums match, smoke test green, backup `.deploy-backups/20261212T040842Z.tar`. Fix branch deleted (was local only). Still open for Peter from the audit (`~/code/ui-smells-alle-bestehenden-uis-gege/reports/code-alongsi.de.md`): sales copy voice (R7, #6) and service icons (R6, #7).
 2026-11-19: brief from the taktfunke-android session (Peter's order "wrap everything up for release"): Taktfunke (`org.aufner.taktfunke`, Music & Audio tool, zero permissions) added to the `/apps/` legal pages. Facts checked against the taktfunke code (photo picker plus `OpenDocumentTree`/`OpenMultipleDocuments`, `CreateDocument` export, `FLAG_SECURE` plus `setRecentsScreenshotEnabled`, confirm-credential lock, backup rules include only `datastore/library.json`). No section renumbering (AGENTS.md and the CH draft cite privacy §§ 10, 11). Privacy DE/EN: § 1 scope, § 3 device data plus "Alles vergessen", § 4 backup only patterns and programs, § 5 save dialog, § 8 "Taktfunke hat gar keine Berechtigung" (the "no access to photos" sentence stays true), § 9 bullet plus h3 subsection on picker-based read-only access, no copies or caches, app lock, screen privacy, forget everything. Terms DE/EN: § 1 scope, § 4 own content stays the user's, § 5 app lock needs a screen lock, § 9 liability note. Overview: tenth app, lead "Lernspiele, Erzählspiele und ein Werkzeug". llms.txt, sitemap lastmod 2026-11-19, Stand 19 November 2026, test date and app list updated. Commit `263be35`, merge `da10314`, deploy 2026-11-19 05:39 UTC: 7 files uploaded, 27/27 checksums match, smoke test green, backup `.deploy-backups/20261119T053907Z.tar`.
 Peter 2026-11-19: Taktfunke is for every age group. Privacy § 12 DE/EN now lists it with the apps also made for children (Families Policy) plus a sentence that picked media never leave the device; commit merged as `74a4d55`, deployed 05:43 UTC (2 files, 27/27 checksums, smoke test green, backup `.deploy-backups/20261119T054313Z.tar`). Play side: target audience must include the under-13 groups and the Families Policy declarations apply (taktfunke session).
 
@@ -17,7 +18,7 @@ Peter 2026-11-19: Taktfunke is for every age group. Privacy § 12 DE/EN now list
 Earlier: 2026-11-13 Nextcloud playground task (see `~/code/.agents/session-handoff.md`); 2026-11-09 app terms and privacy aligned with the consumer-law research; 2026-11-08 `/apps/` section.
 
 ## State
-- Live site == `main` at `74a4d55` (later commits touch only `.agents/`).
+- Live site == `main` at `be50879` (later commits touch only `.agents/`).
 - Privacy § 10 still says "Verkäufer und Vertragspartner beim Kauf ist Google" without a CH exception. Harmless until the first production release with CH on the country list; the CH draft replaces it.
 - Local tests need `PLAYWRIGHT_CHROMIUM_PATH=$(ls -d ~/.cache/ms-playwright/chromium-*/chrome-linux*/chrome | sort -V | tail -1)` (the installed @playwright/test expects headless shell 1223, not cached); `npm run deploy` sets it itself.
 
