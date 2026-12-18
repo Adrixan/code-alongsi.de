@@ -1,5 +1,8 @@
 # Session Handoff
 
+## 2026-12-18: unslop wave 3 (work/unslop)
+Trajectory: hero drops `min-height: 100vh` for padded height (services peek above the fold), button transition names its properties, `/apps/` principle tags use 6px radius, sitemap lastmod for `/` and `/apps/`. Playwright 55 tests green; not merged, pushed or deployed (Code reviews).
+
 *Updated: 2026-12-14 (Handduett on the legal pages, in Play review; live at `b508aa8`)*
 
 ## Trajectory
