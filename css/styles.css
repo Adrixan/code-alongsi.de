@@ -316,7 +316,7 @@ ol {
     text-decoration: none;
     border: 2px solid transparent;
     cursor: pointer;
-    transition: all var(--transition-base);
+    transition: color var(--transition-base), background-color var(--transition-base), border-color var(--transition-base), opacity var(--transition-base), transform var(--transition-base);
     min-height: 44px;
     min-width: 44px;
 }
@@ -575,11 +575,10 @@ ol {
    Hero Section
    ============================================ */
 .hero {
-    min-height: 100vh;
     display: flex;
     align-items: center;
     justify-content: center;
-    padding: calc(var(--header-height-mobile) + var(--space-xl)) var(--container-padding) var(--space-xl);
+    padding: calc(var(--header-height-mobile) + var(--space-2xl)) var(--container-padding) var(--space-2xl);
     background-color: var(--color-void);
     text-align: center;
 }
@@ -1164,7 +1163,7 @@ ol {
     margin-bottom: 0;
     padding: var(--space-xs) var(--space-md);
     border: 1px solid var(--color-fern);
-    border-radius: var(--radius-md);
+    border-radius: 6px;
     color: var(--color-fern);
     font-family: var(--font-heading);
     font-weight: 500;
