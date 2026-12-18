@@ -18,6 +18,7 @@
 # Environment overrides: DEPLOY_HOST (ssh alias), DEPLOY_DIR, SITE_URL.
 
 set -euo pipefail
+umask 022  # staged files must reach the server world-readable, whatever the caller's umask (2026-12-18: 077 shipped 0600 files, nginx 403)
 
 HOST="${DEPLOY_HOST:-code-alongsi.de}"
 REMOTE_DIR="${DEPLOY_DIR:-httpdocs}"
