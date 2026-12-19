@@ -1,5 +1,8 @@
 # Session Handoff
 
+## 2026-12-20: weekly security fix (scan of 2026-12-19, unattended)
+semver 6.3.1 to 6.3.2 (GHSA-rfgr-cjwv-66j6, medium; dev-only via axe-playwright > junit-report-builder > make-dir) with `npm update semver`, lockfile only. npm audit 0, osv-scanner clean, 55 tests green (with `PLAYWRIGHT_CHROMIUM_PATH` set to the cached headless shell 1259). Commit `32512d9`, merge `26eeed0`, pushed. Deploy dry run: server already matches HEAD (lockfile is not shipped), so no upload. Report `~/sync/ai/security-scan/2026-12-19/code-alongsi.de.md`. Note: `work/unslop` (wave 3) is still unmerged.
+
 ## 2026-12-18: unslop wave 3 (work/unslop)
 Trajectory: hero drops `min-height: 100vh` for padded height (services peek above the fold), button transition names its properties, `/apps/` principle tags use 6px radius, sitemap lastmod for `/` and `/apps/`. Playwright 55 tests green; not merged, pushed or deployed (Code reviews).
 
