@@ -291,7 +291,7 @@ test.describe('Apps section (/apps/)', () => {
     'In Memoriam Pascal', 'LinguaFusion', 'The Knots of Alderwick', 'Buchstabenfährte', 'Themetrail',
     'Taktfunke'];
   /** Apps named on the legal pages that are not yet published on Google Play (not on the overview yet). */
-  const IN_REVIEW = ['Handduett'];
+  const IN_REVIEW = ['Handduett', 'Kaufstunde'];
 
   test('every page links to /apps/ in the footer, never in the main navigation', async ({ page }) => {
     for (const path of PAGES) {
@@ -345,11 +345,12 @@ test.describe('Apps section (/apps/)', () => {
       for (const line of ['Code-Alongside', 'Dipl.-Ing. Dipl.-Ing. Peter Wilhelm Aufner, BSc', 'Sandgasse 25/8', '8010 Graz', '+43 676 3838915', 'peter@code-alongsi.de']) {
         await expect(address, line).toContainText(line);
       }
-      await expect(page.locator('.legal-section__updated')).toContainText(/14\. Dezember 2026|14 December 2026/);
+      await expect(page.locator('.legal-section__updated')).toContainText(/21\. Dezember 2026|21 December 2026/);
       await expect(page.locator('link[rel="alternate"][hreflang="de"]')).toHaveCount(1);
       await expect(page.locator('link[rel="alternate"][hreflang="en"]')).toHaveCount(1);
       for (const app of APPS) await expect(page.locator('main'), app).toContainText(app);
-      // In review at Google Play since 2026-12-14: on the legal pages already, on the overview once published.
+      // Handduett in review at Google Play since 2026-12-14, Kaufstunde before its first upload (2026-12-21):
+      // on the legal pages already, on the overview once published.
       for (const app of IN_REVIEW) await expect(page.locator('main'), app).toContainText(app);
     });
   }
