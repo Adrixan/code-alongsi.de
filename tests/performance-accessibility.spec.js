@@ -289,9 +289,9 @@ test.describe('Apps section (/apps/)', () => {
 
   const APPS = ['Sudoku Grove', 'Lernspiele Kids', 'Lernspiele Teens', 'Venomous Snake',
     'In Memoriam Pascal', 'LinguaFusion', 'The Knots of Alderwick', 'Buchstabenfährte', 'Themetrail',
-    'Taktfunke'];
+    'Taktfunke', 'Kaufstunde'];
   /** Apps named on the legal pages that are not yet published on Google Play (not on the overview yet). */
-  const IN_REVIEW = ['Handduett', 'Kaufstunde'];
+  const IN_REVIEW = ['Handduett'];
 
   test('every page links to /apps/ in the footer, never in the main navigation', async ({ page }) => {
     for (const path of PAGES) {
@@ -301,7 +301,7 @@ test.describe('Apps section (/apps/)', () => {
     }
   });
 
-  test('overview lists the ten apps, support contact and all legal pages', async ({ page }) => {
+  test('overview lists the eleven apps, support contact and all legal pages', async ({ page }) => {
     await page.goto('/apps/');
     await expect(page.locator('h1')).toHaveText('Apps von Prof. Aufner');
     await expect(page.locator('.app-list__name')).toHaveText(APPS);
@@ -321,6 +321,7 @@ test.describe('Apps section (/apps/)', () => {
       'In Memoriam Pascal': 'org.aufner.lernspiele.pascal', 'LinguaFusion': 'org.aufner.lernspiele.linguafusion',
       'The Knots of Alderwick': 'org.aufner.lernspiele.alderwick', 'Buchstabenfährte': 'org.aufner.lernspiele.buchstabenfaehrte',
       'Themetrail': 'org.aufner.lernspiele.themetrail', 'Taktfunke': 'org.aufner.taktfunke',
+      'Kaufstunde': 'org.aufner.kaufstunde', // production 2026-12-22
     };
     expect(Object.keys(PACKAGES)).toEqual(APPS);
     await page.goto('/apps/');
@@ -349,7 +350,7 @@ test.describe('Apps section (/apps/)', () => {
       await expect(page.locator('link[rel="alternate"][hreflang="de"]')).toHaveCount(1);
       await expect(page.locator('link[rel="alternate"][hreflang="en"]')).toHaveCount(1);
       for (const app of APPS) await expect(page.locator('main'), app).toContainText(app);
-      // Handduett in review at Google Play since 2026-12-14, Kaufstunde before its first upload (2026-12-21):
+      // Handduett in review at Google Play since 2026-12-14:
       // on the legal pages already, on the overview once published.
       for (const app of IN_REVIEW) await expect(page.locator('main'), app).toContainText(app);
     });
