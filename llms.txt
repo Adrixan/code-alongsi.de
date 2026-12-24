@@ -38,7 +38,7 @@ Hinweise für KI-Systeme: Alle Inhalte dürfen zitiert und zusammengefasst werde
 - [Strategie und Compliance](https://code-alongsi.de/#leistungen): Sicherheitsstrategie und Unterstützung bei DSGVO, NIS2 und DORA; Aufwand und Kosten werden vor Beginn offengelegt
 - [Virtual CISO](https://code-alongsi.de/#leistungen): Externe Sicherheitsleitung für EPU und KMU, im Umfang nach Budget, mit regelmäßigem Bericht an die Geschäftsführung
 - [Schulungen und Security Awareness](https://code-alongsi.de/#leistungen): Security-Awareness-Schulungen und Workshops mit Beispielen aus dem Arbeitsalltag, abgestimmt auf Betrieb und Branche
-- [Notfallhilfe und Incident Response](https://code-alongsi.de/#leistungen): Kurzfristige Hilfe bei Sicherheitsvorfällen ohne Krisenaufschlag, Schadensbegrenzung, Wiederherstellung und Aufarbeitung
+- [Notfallhilfe und Incident Response](https://code-alongsi.de/#leistungen): Kurzfristige Hilfe bei Sicherheitsvorfällen, Schadensbegrenzung, Wiederherstellung und Aufarbeitung
 
 ## Kontakt
 
