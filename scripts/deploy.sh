@@ -27,7 +27,7 @@ BACKUP_DIR=".deploy-backups"
 KEEP_BACKUPS=10
 
 # Allow-list. Add new top-level pages or directories here.
-PATHS=(index.html impressum.html datenschutz.html apps robots.txt sitemap.xml llms.txt css js media .well-known)
+PATHS=(index.html softwareentwicklung.html ki-transformation.html impressum.html datenschutz.html apps robots.txt sitemap.xml llms.txt css js media .well-known)
 
 # Dev files of this repository that an earlier git-based deployment left in the
 # public docroot. Reported on every run, only moved away with --quarantine-legacy.
@@ -83,7 +83,7 @@ while read -r page; do
   if [[ -n "$last_commit" && -n "$lastmod" && "$last_commit" > "$lastmod" ]]; then
     warn "sitemap.xml lastmod for ${page} is ${lastmod}, but the page changed on ${last_commit}"
   fi
-done < <(printf '%s\n' index.html impressum.html datenschutz.html; git ls-files -- 'apps/*.html')
+done < <(printf '%s\n' index.html softwareentwicklung.html ki-transformation.html impressum.html datenschutz.html; git ls-files -- 'apps/*.html')
 
 expires="$(sed -n 's/^Expires: //p' .well-known/security.txt || true)"
 if [[ -n "$expires" ]]; then
@@ -245,6 +245,8 @@ check() {  # path, expected substring in body ("" = reachability only), expected
 
 log "smoke test against ${SITE_URL}"
 check "/"                          "Code-Alongside"              "text/html"
+check "/softwareentwicklung.html"  "Softwareentwicklung für kleine" "text/html"
+check "/ki-transformation.html"    "KI-Transformation für kleine" "text/html"
 check "/impressum.html"            "Impressum"                   "text/html"
 check "/datenschutz.html"          "Datenschutz"                 "text/html"
 check "/apps/"                     "Apps von Prof. Aufner"       "text/html"
@@ -257,6 +259,7 @@ check "/sitemap.xml"               "<urlset"                     "xml"
 check "/llms.txt"                  "# Code-Alongside"            "text/plain"
 check "/.well-known/security.txt"  "Contact:"                    "text/plain"
 check "/css/styles.css"            "Bioluminescent Night"        "text/css"
+check "/media/apps/sudoku-grove-360.webp" "" "image/webp"
 check "/media/fonts/inter-latin-400-normal.woff2" ""
 
 [[ $fail -eq 0 ]] || die "deployed, but the smoke test reported problems (see warnings above)"
