@@ -5,6 +5,7 @@ Order: "Showcase my apps, both on google play and the materials, I published on 
 Built: `softwareentwicklung.html`, `ki-transformation.html`, home page showcase, `/apps/` with icons, screenshots and "Kostenlos im Web"; main navigation and footer on all ten pages; Handduett now listed (published on Play, checked 2026-12-28). Rationale: `DECISIONS.md` 2026-12-28. Legal texts unchanged.
 UI audit and direction: existing brand wins; no eyebrows, badges, decorative icons or nested cards; two lead services, five plain ones; one accent (fern); app icons and real screenshots carry the showcase; screenshots cropped below the app header because the store originals show scrolled text behind it. Sideways scroll on phones fixed on the home page, app terms and Datenschutz; the test now covers every page from 320 to 1280 px.
 New public commitments, open to Peter's veto: development uses AI tools and every change is reviewed and tested; client data and code reach an AI service only with consent; code rights are agreed in writing; agents get only the rights they need and actions are logged. Left out on purpose: OSCP, former CISO role and degrees (never published on this site; Peter can ask for them).
+Live at `706ef48` since 2026-12-28 20:59 UTC: 63/63 tests, 41 of 57 files uploaded, 57/57 checksums match, smoke test green, server backup `.deploy-backups/20261228T205843Z.tar`. Checked live at 390 and 1280 px with a desktop and a mobile user agent: no sideways scroll, all images load. Full-page screenshots show empty app icons unless the script scrolls slowly with `behavior: 'instant'` (lazy loading plus smooth scrolling).
 
 ## 2026-12-20: weekly security fix (scan of 2026-12-19, unattended)
 semver 6.3.1 to 6.3.2 (GHSA-rfgr-cjwv-66j6, medium; dev-only via axe-playwright > junit-report-builder > make-dir) with `npm update semver`, lockfile only. npm audit 0, osv-scanner clean, 55 tests green (with `PLAYWRIGHT_CHROMIUM_PATH` set to the cached headless shell 1259). Commit `32512d9`, merge `26eeed0`, pushed. Deploy dry run: server already matches HEAD (lockfile is not shipped), so no upload. Report `~/sync/ai/security-scan/2026-12-19/code-alongsi.de.md`. Note: `work/unslop` (wave 3) is still unmerged.
@@ -38,7 +39,7 @@ Peter 2026-11-19: Taktfunke is for every age group. Privacy § 12 DE/EN now list
 Earlier: 2026-11-13 Nextcloud playground task (see `~/code/.agents/session-handoff.md`); 2026-11-09 app terms and privacy aligned with the consumer-law research; 2026-11-08 `/apps/` section.
 
 ## State
-- Live site == `main` at `c3a536b` (later commits touch only `.agents/`).
+- Live site == `main` at `706ef48` (later commits touch only `.agents/`).
 - Privacy § 10 still says "Verkäufer und Vertragspartner beim Kauf ist Google" without a CH exception. Harmless until the first production release with CH on the country list; the CH draft replaces it.
 - Local tests need `PLAYWRIGHT_CHROMIUM_PATH=$(ls -d ~/.cache/ms-playwright/chromium-*/chrome-linux*/chrome | sort -V | tail -1)` (the installed @playwright/test expects headless shell 1223, not cached); `npm run deploy` sets it itself.
 
