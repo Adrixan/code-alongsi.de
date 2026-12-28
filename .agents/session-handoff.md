@@ -1,5 +1,11 @@
 # Session Handoff
 
+## 2026-12-28: showcase and service pages (Orchestrator, Peter's order, plan approved incl. going live)
+Order: "Showcase my apps, both on google play and the materials, I published on the web on code-alongsi.de and advertise my software development and ai transformation services on the website."
+Built: `softwareentwicklung.html`, `ki-transformation.html`, home page showcase, `/apps/` with icons, screenshots and "Kostenlos im Web"; main navigation and footer on all ten pages; Handduett now listed (published on Play, checked 2026-12-28). Rationale: `DECISIONS.md` 2026-12-28. Legal texts unchanged.
+UI audit and direction: existing brand wins; no eyebrows, badges, decorative icons or nested cards; two lead services, five plain ones; one accent (fern); app icons and real screenshots carry the showcase; screenshots cropped below the app header because the store originals show scrolled text behind it. Sideways scroll on phones fixed on the home page, app terms and Datenschutz; the test now covers every page from 320 to 1280 px.
+New public commitments, open to Peter's veto: development uses AI tools and every change is reviewed and tested; client data and code reach an AI service only with consent; code rights are agreed in writing; agents get only the rights they need and actions are logged. Left out on purpose: OSCP, former CISO role and degrees (never published on this site; Peter can ask for them).
+
 ## 2026-12-20: weekly security fix (scan of 2026-12-19, unattended)
 semver 6.3.1 to 6.3.2 (GHSA-rfgr-cjwv-66j6, medium; dev-only via axe-playwright > junit-report-builder > make-dir) with `npm update semver`, lockfile only. npm audit 0, osv-scanner clean, 55 tests green (with `PLAYWRIGHT_CHROMIUM_PATH` set to the cached headless shell 1259). Commit `32512d9`, merge `26eeed0`, pushed. Deploy dry run: server already matches HEAD (lockfile is not shipped), so no upload. Report `~/sync/ai/security-scan/2026-12-19/code-alongsi.de.md`. Note: `work/unslop` (wave 3) is still unmerged.
 

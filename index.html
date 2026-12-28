@@ -9,17 +9,17 @@
     <meta name="color-scheme" content="dark">
     <meta name="theme-color" content="#121212">
     <meta name="description"
-        content="Code-Alongside berät KMU in Österreich zu Cybersicherheit, Informationssicherheit, Compliance (DSGVO, NIS2, DORA) und sicherer KI-Einführung.">
+        content="Code-Alongside berät KMU in Österreich zu Cybersicherheit und Compliance, begleitet die Einführung von KI und entwickelt Websites, Apps und Automatisierungen.">
     <meta name="author" content="Peter Aufner">
     <meta name="robots" content="index, follow, max-snippet:-1, max-image-preview:large">
-    <title>Code-Alongside | Beratung & Cybersicherheit für Österreich</title>
+    <title>Code-Alongside | Cybersicherheit, KI & Softwareentwicklung in Graz</title>
     <link rel="canonical" href="https://code-alongsi.de/">
     <link rel="sitemap" type="application/xml" href="/sitemap.xml">
 
     <!-- Open Graph / Social -->
-    <meta property="og:title" content="Code-Alongside | Beratung & Cybersicherheit für Österreich">
+    <meta property="og:title" content="Code-Alongside | Cybersicherheit, KI & Softwareentwicklung in Graz">
     <meta property="og:description"
-        content="Cybersicherheit, Informationssicherheit, Compliance und sichere KI-Integration für KMU in Österreich.">
+        content="Cybersicherheit, Compliance, KI-Transformation und Softwareentwicklung für KMU in Österreich.">
     <meta property="og:url" content="https://code-alongsi.de/">
     <meta property="og:type" content="website">
     <meta property="og:site_name" content="Code-Alongside">
@@ -46,7 +46,7 @@
                 "name": "Code-Alongside",
                 "url": "https://code-alongsi.de/",
                 "logo": "https://code-alongsi.de/media/Logo.png",
-                "description": "Beratung für Cybersicherheit, Informationssicherheit und sichere KI-Integration für den heimischen Mittelstand.",
+                "description": "Cybersicherheit, KI-Transformation und Softwareentwicklung für den heimischen Mittelstand.",
                 "email": "peter@code-alongsi.de",
                 "telephone": "+43 676 3838915",
                 "vatID": "ATU80792545",
@@ -59,12 +59,13 @@
                     "addressCountry": "AT"
                 },
                 "areaServed": { "@type": "Country", "name": "Österreich" },
-                "knowsAbout": ["Cybersicherheit", "Informationssicherheit", "Künstliche Intelligenz", "DSGVO", "NIS2", "DORA", "Incident Response"],
+                "knowsAbout": ["Cybersicherheit", "Informationssicherheit", "Künstliche Intelligenz", "KI-Agenten", "Softwareentwicklung", "Android-Apps", "Automatisierung", "DSGVO", "NIS2", "DORA", "Incident Response"],
                 "hasOfferCatalog": {
                     "@type": "OfferCatalog",
                     "name": "Leistungen",
                     "itemListElement": [
-                        { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Sichere KI-Integration", "description": "Begleitung bei der Einführung von KI mit Fokus auf Datensouveränität und DSGVO-konforme Lösungen." } },
+                        { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Softwareentwicklung", "url": "https://code-alongsi.de/softwareentwicklung.html", "description": "Websites, Web-Anwendungen, Android-Apps und Automatisierungen für kleine und mittlere Betriebe." } },
+                        { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "KI-Transformation", "url": "https://code-alongsi.de/ki-transformation.html", "description": "Einführung von KI-Assistenten und KI-Agenten vom Pilot bis zum Betrieb, mit Blick auf DSGVO und Datensouveränität." } },
                         { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Informationssicherheit", "description": "Risikobewertungen, Schutzmaßnahmen nach Risiko, Sicherheitskonzepte und Penetrationstests für KMU." } },
                         { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Strategie und Compliance", "description": "Sicherheitsstrategie und Unterstützung bei DSGVO, NIS2 und DORA für österreichische Betriebe." } },
                         { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Virtual CISO", "description": "Externe Sicherheitsleitung für EPU und KMU, im Umfang nach Budget." } },
@@ -108,6 +109,15 @@
                     <li class="nav__item">
                         <a href="#leistungen" class="nav__link">Leistungen</a>
                     </li>
+                    <li class="nav__item">
+                        <a href="/softwareentwicklung.html" class="nav__link">Softwareentwicklung</a>
+                    </li>
+                    <li class="nav__item">
+                        <a href="/ki-transformation.html" class="nav__link">KI-Transformation</a>
+                    </li>
+                    <li class="nav__item">
+                        <a href="/apps/" class="nav__link">Apps &amp; Materialien</a>
+                    </li>
                     <li class="nav__item nav__item--cta">
                         <a href="#kontakt" class="nav__link nav__link--cta">Kontakt</a>
                     </li>
@@ -122,10 +132,10 @@
         <section class="hero" aria-labelledby="hero-title">
             <div class="hero__container">
                 <h1 id="hero-title" class="hero__title">
-                    Cybersicherheit & KI für den heimischen Mittelstand
+                    Cybersicherheit, KI & Software für den heimischen Mittelstand
                 </h1>
                 <p class="hero__subtitle">
-                    Risikobewertung, Compliance (DSGVO, NIS2, DORA), sichere KI-Einführung, Schulungen und Hilfe im Ernstfall für KMU in Österreich.
+                    Code-Alongside entwickelt Software, führt KI in Betrieben ein und kümmert sich um Sicherheit und Compliance: für KMU in Österreich.
                 </p>
                 <div class="hero__cta-group">
                     <a href="#leistungen" class="hero__cta button button--secondary">
@@ -145,20 +155,32 @@
 
                 <div class="services__grid">
 
-                    <!-- Service 1 (Previously 5): Sichere KI-Integration -->
-                    <article class="service-card" aria-labelledby="service-1-title">
-                        <h3 id="service-1-title" class="service-card__title">Sichere KI-Integration</h3>
+                    <article class="service-card service-card--lead" aria-labelledby="service-1-title">
+                        <h3 id="service-1-title" class="service-card__title">Softwareentwicklung</h3>
+                        <p class="service-card__text">Websites, Android-Apps und Programme, die wiederkehrende Arbeit übernehmen.</p>
                         <ul class="service-card__list">
-                            <li>Begleitung bei der Einführung von KI in Ihrem Betrieb, Schritt für Schritt.</li>
-                            <li>Auswahl DSGVO-konformer Lösungen von heimischen Anbietern, damit Ihre Daten unter Ihrer Kontrolle bleiben.</li>
-                            <li>Einsatz von KI dort, wo sie Ihren Fachkräften Routinearbeit abnimmt.</li>
-                            <li>Bewertung von Risiken und Nutzen der KI für Ihren Betrieb.</li>
+                            <li>Websites und Web-Anwendungen, auch mit WordPress und PHP.</li>
+                            <li>Android-Apps bis zur Veröffentlichung bei Google Play.</li>
+                            <li>Automatisierungen und Schnittstellen zwischen Ihren Programmen.</li>
+                            <li>Automatische Tests und eine Prüfung auf bekannte Sicherheitslücken vor jeder Auslieferung.</li>
                         </ul>
+                        <a href="/softwareentwicklung.html" class="service-card__link">Mehr zur Softwareentwicklung</a>
                     </article>
 
-                    <!-- Service 2 (Previously 1): Informationssicherheit -->
-                    <article class="service-card" aria-labelledby="service-2-title">
-                        <h3 id="service-2-title" class="service-card__title">Informationssicherheit</h3>
+                    <article class="service-card service-card--lead" aria-labelledby="service-2-title">
+                        <h3 id="service-2-title" class="service-card__title">KI-Transformation</h3>
+                        <p class="service-card__text">KI-Assistenten und KI-Agenten für Ihren Betrieb, vom ersten Pilot bis zum laufenden Einsatz.</p>
+                        <ul class="service-card__list">
+                            <li>Auswahl der Aufgaben, bei denen KI Ihren Fachkräften Routinearbeit abnimmt.</li>
+                            <li>DSGVO-konforme Lösungen, auch von heimischen Anbietern oder auf eigener Hardware.</li>
+                            <li>Bewertung von Risiken und Nutzen, bevor ein System in den Betrieb geht.</li>
+                            <li>Schulung Ihres Teams und schriftliche Regeln für den Einsatz.</li>
+                        </ul>
+                        <a href="/ki-transformation.html" class="service-card__link">Mehr zur KI-Transformation</a>
+                    </article>
+
+                    <article class="service-card" aria-labelledby="service-3-title">
+                        <h3 id="service-3-title" class="service-card__title">Informationssicherheit</h3>
                         <ul class="service-card__list">
                             <li>Schutzmaßnahmen, gereiht nach Risiko und Aufwand für Ihren Betrieb.</li>
                             <li>Risikobewertungen für österreichische KMU.</li>
@@ -167,9 +189,8 @@
                         </ul>
                     </article>
 
-                    <!-- Service 3 (Previously 2): Strategie & Compliance -->
-                    <article class="service-card" aria-labelledby="service-3-title">
-                        <h3 id="service-3-title" class="service-card__title">Strategie &amp; Compliance</h3>
+                    <article class="service-card" aria-labelledby="service-4-title">
+                        <h3 id="service-4-title" class="service-card__title">Strategie &amp; Compliance</h3>
                         <ul class="service-card__list">
                             <li>Sicherheitsstrategie für Ihren Betrieb, erklärt in verständlicher Sprache.</li>
                             <li>DSGVO, NIS2 und DORA: welche Pflichten für Ihren Betrieb gelten und wie Sie sie erfüllen.</li>
@@ -178,9 +199,8 @@
                         </ul>
                     </article>
 
-                    <!-- Service 4 (Previously 3): vCISO -->
-                    <article class="service-card" aria-labelledby="service-4-title">
-                        <h3 id="service-4-title" class="service-card__title">Virtual CISO</h3>
+                    <article class="service-card" aria-labelledby="service-5-title">
+                        <h3 id="service-5-title" class="service-card__title">Virtual CISO</h3>
                         <ul class="service-card__list">
                             <li>Externe Sicherheitsleitung (CISO) für Betriebe ohne eigene Stelle dafür.</li>
                             <li>Sicherheitsplanung für EPU und KMU, im Umfang nach Ihrem Budget.</li>
@@ -189,9 +209,8 @@
                         </ul>
                     </article>
 
-                    <!-- Service 5 (Previously 4): Schulungen -->
-                    <article class="service-card" aria-labelledby="service-5-title">
-                        <h3 id="service-5-title" class="service-card__title">Schulungen & Security Awareness</h3>
+                    <article class="service-card" aria-labelledby="service-6-title">
+                        <h3 id="service-6-title" class="service-card__title">Schulungen & Security Awareness</h3>
                         <ul class="service-card__list">
                             <li>Ihre Mitarbeitenden lernen, Angriffe wie Phishing zu erkennen und richtig zu melden.</li>
                             <li>Security Awareness mit Beispielen aus Ihrem Arbeitsalltag, in verständlicher Sprache.</li>
@@ -200,9 +219,8 @@
                         </ul>
                     </article>
 
-                    <!-- Service 6 (New): Notfallhilfe & Incident Response -->
-                    <article class="service-card" aria-labelledby="service-6-title">
-                        <h3 id="service-6-title" class="service-card__title">Notfallhilfe & Incident Response</h3>
+                    <article class="service-card" aria-labelledby="service-7-title">
+                        <h3 id="service-7-title" class="service-card__title">Notfallhilfe & Incident Response</h3>
                         <ul class="service-card__list">
                             <li>Kurzfristige Hilfe bei Sicherheitsvorfällen.</li>
                             <li>Erste Schritte zur Schadensbegrenzung und Begleitung durch den ganzen Vorfall.</li>
@@ -212,6 +230,84 @@
                     </article>
 
                 </div>
+            </div>
+        </section>
+
+        <!-- Showcase: own apps and learning materials -->
+        <section id="eigene-projekte" class="showcase" aria-labelledby="showcase-title">
+            <div class="showcase__container">
+                <div class="showcase__split">
+                    <div class="showcase__text">
+                        <h2 id="showcase-title">Eigene Apps und Lernmaterialien</h2>
+                        <p>Zwölf Android-Apps von Code-Alongside sind bei Google Play erhältlich: Lernspiele, Erzählspiele und zwei Werkzeuge. Sie laufen offline und kommen ohne Werbung, Tracking und Benutzerkonto aus.</p>
+                        <p>Dazu kommen kostenlose Lernspiele und Arbeitsblätter im Web, die in jedem Browser funktionieren.</p>
+                        <a href="/apps/" class="button button--secondary">Apps &amp; Materialien ansehen</a>
+                    </div>
+                    <div class="shots">
+                        <figure class="shots__item">
+                            <img class="shot" src="/media/apps/sudoku-grove-360.webp" srcset="/media/apps/sudoku-grove-360.webp 360w, /media/apps/sudoku-grove-720.webp 720w"
+                            sizes="(min-width: 900px) 220px, 30vw" width="360" height="447" alt="Sudoku-Gitter mit einem Tipp zur Lösungstechnik" loading="lazy" decoding="async">
+                            <figcaption>Sudoku Grove</figcaption>
+                        </figure>
+                        <figure class="shots__item">
+                            <img class="shot" src="/media/apps/kaufstunde-360.webp" srcset="/media/apps/kaufstunde-360.webp 360w, /media/apps/kaufstunde-720.webp 720w"
+                            sizes="(min-width: 900px) 220px, 30vw" width="360" height="447" alt="Ein Preis, umgerechnet in Arbeitsstunden" loading="lazy" decoding="async">
+                            <figcaption>Kaufstunde</figcaption>
+                        </figure>
+                        <figure class="shots__item">
+                            <img class="shot" src="/media/apps/in-memoriam-pascal-360.webp" srcset="/media/apps/in-memoriam-pascal-360.webp 360w, /media/apps/in-memoriam-pascal-720.webp 720w"
+                            sizes="(min-width: 900px) 220px, 30vw" width="360" height="447" alt="Pascal-Programm im Editor mit Ausgabe" loading="lazy" decoding="async">
+                            <figcaption>In Memoriam Pascal</figcaption>
+                        </figure>
+                    </div>
+                </div>
+
+                <h3 class="showcase__heading">Bei Google Play</h3>
+                <ul class="icon-row">
+                    <li class="icon-row__item">
+                        <a href="https://play.google.com/store/apps/details?id=org.aufner.lernspiele.sudoku&amp;hl=de" class="icon-row__link"><img src="/media/apps/sudoku-grove-icon.webp" width="144" height="144" alt="" loading="lazy" decoding="async"><span>Sudoku Grove</span></a>
+                    </li>
+                    <li class="icon-row__item">
+                        <a href="https://play.google.com/store/apps/details?id=org.aufner.lernspiele.kids&amp;hl=de" class="icon-row__link"><img src="/media/apps/lernspiele-kids-icon.webp" width="144" height="144" alt="" loading="lazy" decoding="async"><span>Lernspiele Kids</span></a>
+                    </li>
+                    <li class="icon-row__item">
+                        <a href="https://play.google.com/store/apps/details?id=org.aufner.lernspiele.teens&amp;hl=de" class="icon-row__link"><img src="/media/apps/lernspiele-teens-icon.webp" width="144" height="144" alt="" loading="lazy" decoding="async"><span>Lernspiele Teens</span></a>
+                    </li>
+                    <li class="icon-row__item">
+                        <a href="https://play.google.com/store/apps/details?id=org.aufner.lernspiele.snake&amp;hl=de" class="icon-row__link"><img src="/media/apps/venomous-snake-icon.webp" width="144" height="144" alt="" loading="lazy" decoding="async"><span>Venomous Snake</span></a>
+                    </li>
+                    <li class="icon-row__item">
+                        <a href="https://play.google.com/store/apps/details?id=org.aufner.lernspiele.pascal&amp;hl=de" class="icon-row__link"><img src="/media/apps/in-memoriam-pascal-icon.webp" width="144" height="144" alt="" loading="lazy" decoding="async"><span>In Memoriam Pascal</span></a>
+                    </li>
+                    <li class="icon-row__item">
+                        <a href="https://play.google.com/store/apps/details?id=org.aufner.lernspiele.linguafusion&amp;hl=de" class="icon-row__link"><img src="/media/apps/linguafusion-icon.webp" width="144" height="144" alt="" loading="lazy" decoding="async"><span>LinguaFusion</span></a>
+                    </li>
+                    <li class="icon-row__item">
+                        <a href="https://play.google.com/store/apps/details?id=org.aufner.lernspiele.alderwick&amp;hl=de" class="icon-row__link"><img src="/media/apps/knots-of-alderwick-icon.webp" width="144" height="144" alt="" loading="lazy" decoding="async"><span>The Knots of Alderwick</span></a>
+                    </li>
+                    <li class="icon-row__item">
+                        <a href="https://play.google.com/store/apps/details?id=org.aufner.lernspiele.buchstabenfaehrte&amp;hl=de" class="icon-row__link"><img src="/media/apps/buchstabenfaehrte-icon.webp" width="144" height="144" alt="" loading="lazy" decoding="async"><span>Buchstabenfährte</span></a>
+                    </li>
+                    <li class="icon-row__item">
+                        <a href="https://play.google.com/store/apps/details?id=org.aufner.lernspiele.themetrail&amp;hl=de" class="icon-row__link"><img src="/media/apps/themetrail-icon.webp" width="144" height="144" alt="" loading="lazy" decoding="async"><span>Themetrail</span></a>
+                    </li>
+                    <li class="icon-row__item">
+                        <a href="https://play.google.com/store/apps/details?id=org.aufner.lernspiele.handduett&amp;hl=de" class="icon-row__link"><img src="/media/apps/handduett-icon.webp" width="144" height="144" alt="" loading="lazy" decoding="async"><span>Handduett</span></a>
+                    </li>
+                    <li class="icon-row__item">
+                        <a href="https://play.google.com/store/apps/details?id=org.aufner.taktfunke&amp;hl=de" class="icon-row__link"><img src="/media/apps/taktfunke-icon.webp" width="144" height="144" alt="" loading="lazy" decoding="async"><span>Taktfunke</span></a>
+                    </li>
+                    <li class="icon-row__item">
+                        <a href="https://play.google.com/store/apps/details?id=org.aufner.kaufstunde&amp;hl=de" class="icon-row__link"><img src="/media/apps/kaufstunde-icon.webp" width="144" height="144" alt="" loading="lazy" decoding="async"><span>Kaufstunde</span></a>
+                    </li>
+                </ul>
+
+                <h3 class="showcase__heading">Kostenlos im Web</h3>
+                <ul class="web-list">
+                    <li><a href="https://lernspiele.aufner.org/">Lernspiele</a> Übungs- und Erzählspiele für Kinder und Jugendliche, ohne Anmeldung.</li>
+                    <li><a href="https://lernmaterial.aufner.org/">Arbeitsblätter</a> Generatoren für druckfertige A4-Blätter mit Lösungen, für Kinder ab 5 Jahren.</li>
+                    <li><a href="https://prof.aufner.org/blog/">Blog von Prof. Aufner</a> Beiträge zu digitaler Sicherheit, Informatik und KI, mit Quellen.</li>
+                </ul>
             </div>
         </section>
 
@@ -246,13 +342,14 @@
 
             <div class="footer__brand">
                 <span class="footer__logo">Code-<span class="logo__accent">Alongside</span></span>
-                <p class="footer__tagline">Cybersicherheit und KI-Beratung in Graz</p>
+                <p class="footer__tagline">Cybersicherheit, KI und Softwareentwicklung in Graz</p>
             </div>
 
             <nav class="footer__nav" aria-label="Fußzeile: Leistungen">
                 <h3 class="footer__heading">Leistungen</h3>
                 <ul class="footer__list">
-                    <li><a href="#leistungen" class="footer__link">Sichere KI-Integration</a></li>
+                    <li><a href="/softwareentwicklung.html" class="footer__link">Softwareentwicklung</a></li>
+                    <li><a href="/ki-transformation.html" class="footer__link">KI-Transformation</a></li>
                     <li><a href="#leistungen" class="footer__link">Informationssicherheit</a></li>
                     <li><a href="#leistungen" class="footer__link">Strategie &amp; Compliance</a></li>
                     <li><a href="#leistungen" class="footer__link">vCISO</a></li>
@@ -265,7 +362,7 @@
                 <h3 class="footer__heading">Unternehmen</h3>
                 <ul class="footer__list">
                     <li><a href="#kontakt" class="footer__link">Kontakt</a></li>
-                    <li><a href="/apps/" class="footer__link">Apps</a></li>
+                    <li><a href="/apps/" class="footer__link">Apps &amp; Materialien</a></li>
                 </ul>
             </nav>
 

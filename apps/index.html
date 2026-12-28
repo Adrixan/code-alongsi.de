@@ -9,14 +9,14 @@
     <meta name="color-scheme" content="dark">
     <meta name="theme-color" content="#121212">
     <meta name="author" content="Peter Aufner">
-    <meta name="description" content="Offline-Lernspiele und Erzählspiele für Android von Prof. Aufner, angeboten von Code-Alongside: ohne Werbung, ohne Tracking, ohne Konten.">
+    <meta name="description" content="Zwölf Android-Apps von Prof. Aufner bei Google Play sowie kostenlose Lernspiele, Arbeitsblätter und Unterrichtsplanungen im Web, angeboten von Code-Alongside.">
     <meta name="robots" content="index, follow, max-snippet:-1, max-image-preview:large">
     <title>Apps von Prof. Aufner | Code-Alongside</title>
     <link rel="canonical" href="https://code-alongsi.de/apps/">
 
     <!-- Open Graph -->
     <meta property="og:title" content="Apps von Prof. Aufner | Code-Alongside">
-    <meta property="og:description" content="Offline-Lernspiele und Erzählspiele für Android von Prof. Aufner, angeboten von Code-Alongside: ohne Werbung, ohne Tracking, ohne Konten.">
+    <meta property="og:description" content="Zwölf Android-Apps von Prof. Aufner bei Google Play sowie kostenlose Lernspiele, Arbeitsblätter und Unterrichtsplanungen im Web, angeboten von Code-Alongside.">
     <meta property="og:url" content="https://code-alongsi.de/apps/">
     <meta property="og:type" content="website">
     <meta property="og:site_name" content="Code-Alongside">
@@ -57,6 +57,15 @@
                     <li class="nav__item">
                         <a href="/#leistungen" class="nav__link">Leistungen</a>
                     </li>
+                    <li class="nav__item">
+                        <a href="/softwareentwicklung.html" class="nav__link">Softwareentwicklung</a>
+                    </li>
+                    <li class="nav__item">
+                        <a href="/ki-transformation.html" class="nav__link">KI-Transformation</a>
+                    </li>
+                    <li class="nav__item">
+                        <a href="/apps/" class="nav__link" aria-current="page">Apps &amp; Materialien</a>
+                    </li>
                     <li class="nav__item nav__item--cta">
                         <a href="/#kontakt" class="nav__link nav__link--cta">Kontakt</a>
                     </li>
@@ -67,10 +76,14 @@
 
     <!-- Main Content -->
     <main id="main-content">
-        <section class="legal-section" aria-labelledby="apps-title">
-            <div class="legal-section__container">
-                <h1 id="apps-title" class="section__title">Apps von Prof. Aufner</h1>
-
+        <section class="page-hero" aria-labelledby="apps-title">
+            <div class="page-hero__container">
+                <h1 id="apps-title">Apps von Prof. Aufner</h1>
+                <p class="page-hero__lead">
+                    Lernspiele, Erzählspiele und zwei Werkzeuge für Android von Peter Aufner, Lehrer für Informatik und
+                    Digitale Grundbildung (Prof. Aufner). Entwickelt und angeboten werden die Apps von
+                    Code-Alongside, dem IT-Unternehmen von Peter Aufner in Graz.
+                </p>
                 <nav class="apps-subnav" aria-label="Apps: Seiten">
                     <ul class="apps-subnav__list">
                         <li><a href="/apps/" class="apps-subnav__link" aria-current="page">Übersicht</a></li>
@@ -79,73 +92,164 @@
                         <li><a href="/apps/en/privacy.html" class="apps-subnav__link" hreflang="en" lang="en">Privacy and terms in English</a></li>
                     </ul>
                 </nav>
+            </div>
+        </section>
 
-                <div class="legal-section__content">
-                    <p class="legal-section__lead">
-                        Lernspiele, Erzählspiele und zwei Werkzeuge für Android von Peter Aufner, Lehrer für Informatik und
-                        Digitale Grundbildung (Prof. Aufner). Entwickelt und angeboten werden die Apps von
-                        Code-Alongside, dem IT-Unternehmen von Peter Aufner in Graz.
-                    </p>
-                    <ul class="badge-list" aria-label="Grundsätze aller Apps">
-                        <li>Offline</li>
-                        <li>Keine Werbung</li>
-                        <li>Kein Tracking</li>
-                        <li>Keine Konten</li>
-                    </ul>
-                    <p>
-                        Die Apps sind bei Google Play erhältlich; der Name jeder App in der Liste führt zu ihrer
-                        Seite bei Google Play. Jedes Spiel gibt es auch als kostenlose Web-Version; die Apps
-                        ergänzen sie um Funktionen für Android und laufen vollständig ohne Internetverbindung. Taktfunke ist eine reine Android-App; Kaufstunde gibt es auch als <a href="https://kaufstunde.aufner.org/">Web-Version</a>.
-                    </p>
+        <section class="page-section page-section--flush" aria-labelledby="play-title">
+            <div class="page-section__container">
+                <div class="shots shots--four">
+                        <figure class="shots__item">
+                            <img class="shot" src="/media/apps/sudoku-grove-360.webp" srcset="/media/apps/sudoku-grove-360.webp 360w, /media/apps/sudoku-grove-720.webp 720w"
+                            sizes="(min-width: 900px) 270px, 44vw" width="360" height="447" alt="Sudoku-Gitter mit einem Tipp zur Lösungstechnik" fetchpriority="high" decoding="async">
+                            <figcaption>Sudoku Grove</figcaption>
+                        </figure>
+                        <figure class="shots__item">
+                            <img class="shot" src="/media/apps/buchstabenfaehrte-360.webp" srcset="/media/apps/buchstabenfaehrte-360.webp 360w, /media/apps/buchstabenfaehrte-720.webp 720w"
+                            sizes="(min-width: 900px) 270px, 44vw" width="360" height="447" alt="Buchstabengitter mit Wortpfaden" fetchpriority="high" decoding="async">
+                            <figcaption>Buchstabenfährte</figcaption>
+                        </figure>
+                        <figure class="shots__item">
+                            <img class="shot" src="/media/apps/handduett-360.webp" srcset="/media/apps/handduett-360.webp 360w, /media/apps/handduett-720.webp 720w"
+                            sizes="(min-width: 900px) 270px, 44vw" width="360" height="447" alt="Tippspiel für beide Hände" loading="lazy" decoding="async">
+                            <figcaption>Handduett</figcaption>
+                        </figure>
+                        <figure class="shots__item">
+                            <img class="shot" src="/media/apps/kaufstunde-360.webp" srcset="/media/apps/kaufstunde-360.webp 360w, /media/apps/kaufstunde-720.webp 720w"
+                            sizes="(min-width: 900px) 270px, 44vw" width="360" height="447" alt="Ein Preis, umgerechnet in Arbeitsstunden" loading="lazy" decoding="async">
+                            <figcaption>Kaufstunde</figcaption>
+                        </figure>
+                </div>
 
-                    <h2>Die Apps</h2>
-                    <ul class="app-list">
-                        <li class="app-list__item">
+                <h2 id="play-title" class="page-section__title">Bei Google Play</h2>
+                <p class="page-section__intro">
+                    Die Apps sind bei Google Play erhältlich; der Name jeder App führt zu ihrer Seite bei Google Play.
+                    Alle laufen ohne Internetverbindung, ohne Werbung, ohne Tracking und ohne Benutzerkonto.
+                    Jedes Spiel gibt es auch als kostenlose Web-Version, ebenso Kaufstunde; Taktfunke ist eine reine Android-App.
+                </p>
+                <ul class="app-list">
+                    <li class="app-list__item">
+                        <img class="app-list__icon" src="/media/apps/sudoku-grove-icon.webp" width="144" height="144" alt="" loading="lazy" decoding="async">
+                        <div>
                             <span class="app-list__name"><a href="https://play.google.com/store/apps/details?id=org.aufner.lernspiele.sudoku&amp;hl=de">Sudoku Grove</a></span>
-                            Sudoku mit Tipps, die die Lösungstechnik erklären, Tagesrätsel mit Archiv und Rätselheften zum Ausdrucken.
-                        </li>
-                        <li class="app-list__item">
+                            <p>Sudoku mit Tipps, die die Lösungstechnik erklären, Tagesrätsel mit Archiv und Rätselheften zum Ausdrucken.</p>
+                            <a href="https://lernspiele.aufner.org/teens/sudoku/" class="app-list__web">Web-Version<span class="visually-hidden"> von Sudoku Grove</span></a>
+                        </div>
+                    </li>
+                    <li class="app-list__item">
+                        <img class="app-list__icon" src="/media/apps/lernspiele-kids-icon.webp" width="144" height="144" alt="" loading="lazy" decoding="async">
+                        <div>
                             <span class="app-list__name"><a href="https://play.google.com/store/apps/details?id=org.aufner.lernspiele.kids&amp;hl=de">Lernspiele Kids</a></span>
-                            Übungsspiele für die Volksschule nach dem österreichischen Lehrplan, mit Vorlesefunktion und Elternbericht.
-                        </li>
-                        <li class="app-list__item">
+                            <p>Übungsspiele für die Volksschule nach dem österreichischen Lehrplan, mit Vorlesefunktion und Elternbericht.</p>
+                            <a href="https://lernspiele.aufner.org/" class="app-list__web">Web-Version<span class="visually-hidden"> von Lernspiele Kids</span></a>
+                        </div>
+                    </li>
+                    <li class="app-list__item">
+                        <img class="app-list__icon" src="/media/apps/lernspiele-teens-icon.webp" width="144" height="144" alt="" loading="lazy" decoding="async">
+                        <div>
                             <span class="app-list__name"><a href="https://play.google.com/store/apps/details?id=org.aufner.lernspiele.teens&amp;hl=de">Lernspiele Teens</a></span>
-                            Übungsspiele für Mittelschule und AHS in vielen Fächern, mit Training für die nächste Schularbeit.
-                        </li>
-                        <li class="app-list__item">
+                            <p>Übungsspiele für Mittelschule und AHS in vielen Fächern, mit Training für die nächste Schularbeit.</p>
+                            <a href="https://lernspiele.aufner.org/" class="app-list__web">Web-Version<span class="visually-hidden"> von Lernspiele Teens</span></a>
+                        </div>
+                    </li>
+                    <li class="app-list__item">
+                        <img class="app-list__icon" src="/media/apps/venomous-snake-icon.webp" width="144" height="144" alt="" loading="lazy" decoding="async">
+                        <div>
                             <span class="app-list__name"><a href="https://play.google.com/store/apps/details?id=org.aufner.lernspiele.snake&amp;hl=de">Venomous Snake</a></span>
-                            Ein Story-Spiel, in dem Sie echtes Python programmieren; Python läuft direkt auf dem Gerät.
-                        </li>
-                        <li class="app-list__item">
+                            <p>Ein Story-Spiel, in dem Sie echtes Python programmieren; Python läuft direkt auf dem Gerät.</p>
+                            <a href="https://lernspiele.aufner.org/teens/venomous-snake/" class="app-list__web">Web-Version<span class="visually-hidden"> von Venomous Snake</span></a>
+                        </div>
+                    </li>
+                    <li class="app-list__item">
+                        <img class="app-list__icon" src="/media/apps/in-memoriam-pascal-icon.webp" width="144" height="144" alt="" loading="lazy" decoding="async">
+                        <div>
                             <span class="app-list__name"><a href="https://play.google.com/store/apps/details?id=org.aufner.lernspiele.pascal&amp;hl=de">In Memoriam Pascal</a></span>
-                            Ein Erzählspiel zum Programmieren mit Pascal; der Compiler arbeitet offline auf dem Gerät.
-                        </li>
-                        <li class="app-list__item">
+                            <p>Ein Erzählspiel zum Programmieren mit Pascal; der Compiler arbeitet offline auf dem Gerät.</p>
+                            <a href="https://lernspiele.aufner.org/teens/in-memoriam-pascal/" class="app-list__web">Web-Version<span class="visually-hidden"> von In Memoriam Pascal</span></a>
+                        </div>
+                    </li>
+                    <li class="app-list__item">
+                        <img class="app-list__icon" src="/media/apps/linguafusion-icon.webp" width="144" height="144" alt="" loading="lazy" decoding="async">
+                        <div>
                             <span class="app-list__name"><a href="https://play.google.com/store/apps/details?id=org.aufner.lernspiele.linguafusion&amp;hl=de">LinguaFusion</a></span>
-                            Vokabeltraining als Spiel, mit verteilter Wiederholung und Aussprache über die Vorlesefunktion.
-                        </li>
-                        <li class="app-list__item">
+                            <p>Vokabeltraining als Spiel, mit verteilter Wiederholung und Aussprache über die Vorlesefunktion.</p>
+                            <a href="https://lernspiele.aufner.org/teens/linguafusion/" class="app-list__web">Web-Version<span class="visually-hidden"> von LinguaFusion</span></a>
+                        </div>
+                    </li>
+                    <li class="app-list__item">
+                        <img class="app-list__icon" src="/media/apps/knots-of-alderwick-icon.webp" width="144" height="144" alt="" loading="lazy" decoding="async">
+                        <div>
                             <span class="app-list__name"><a href="https://play.google.com/store/apps/details?id=org.aufner.lernspiele.alderwick&amp;hl=de">The Knots of Alderwick</a></span>
-                            Ein Erzählspiel über starre gesellschaftliche Hierarchien in der Geschichte, gespielt über ein Schuljahr in einer erfundenen Hafenstadt.
-                        </li>
-                        <li class="app-list__item">
+                            <p>Ein Erzählspiel über starre gesellschaftliche Hierarchien in der Geschichte, gespielt über ein Schuljahr in einer erfundenen Hafenstadt.</p>
+                            <a href="https://lernspiele.aufner.org/teens/knots-of-alderwick/" class="app-list__web">Web-Version<span class="visually-hidden"> von The Knots of Alderwick</span></a>
+                        </div>
+                    </li>
+                    <li class="app-list__item">
+                        <img class="app-list__icon" src="/media/apps/buchstabenfaehrte-icon.webp" width="144" height="144" alt="" loading="lazy" decoding="async">
+                        <div>
                             <span class="app-list__name"><a href="https://play.google.com/store/apps/details?id=org.aufner.lernspiele.buchstabenfaehrte&amp;hl=de">Buchstabenfährte</a></span>
-                            Ein Worträtsel: Fünf Wörter eines Themas laufen als Pfade durch ein Buchstabengitter, ihr Schlüssel verrät das Thema des nächsten Rätsels. Mit Vorlesefunktion und Rätselheften zum Ausdrucken.
-                        </li>
-                        <li class="app-list__item">
+                            <p>Ein Worträtsel: Fünf Wörter eines Themas laufen als Pfade durch ein Buchstabengitter, ihr Schlüssel verrät das Thema des nächsten Rätsels. Mit Vorlesefunktion und Rätselheften zum Ausdrucken.</p>
+                            <a href="https://lernspiele.aufner.org/teens/buchstabenfaehrte/" class="app-list__web">Web-Version<span class="visually-hidden"> von Buchstabenfährte</span></a>
+                        </div>
+                    </li>
+                    <li class="app-list__item">
+                        <img class="app-list__icon" src="/media/apps/themetrail-icon.webp" width="144" height="144" alt="" loading="lazy" decoding="async">
+                        <div>
                             <span class="app-list__name"><a href="https://play.google.com/store/apps/details?id=org.aufner.lernspiele.themetrail&amp;hl=de">Themetrail</a></span>
-                            Die englische Ausgabe von Buchstabenfährte, mit englischer Oberfläche und englischen Rätseln.
-                        </li>
-                        <li class="app-list__item">
+                            <p>Die englische Ausgabe von Buchstabenfährte, mit englischer Oberfläche und englischen Rätseln.</p>
+                            <a href="https://lernspiele.aufner.org/teens/themetrail/" class="app-list__web">Web-Version<span class="visually-hidden"> von Themetrail</span></a>
+                        </div>
+                    </li>
+                    <li class="app-list__item">
+                        <img class="app-list__icon" src="/media/apps/handduett-icon.webp" width="144" height="144" alt="" loading="lazy" decoding="async">
+                        <div>
+                            <span class="app-list__name"><a href="https://play.google.com/store/apps/details?id=org.aufner.lernspiele.handduett&amp;hl=de">Handduett</a></span>
+                            <p>Acht Tippspiele, bei denen beide Hände gleichzeitig arbeiten, in vier Schwierigkeitsstufen.</p>
+                            <a href="https://lernspiele.aufner.org/kids/handduett/" class="app-list__web">Web-Version<span class="visually-hidden"> von Handduett</span></a>
+                        </div>
+                    </li>
+                    <li class="app-list__item">
+                        <img class="app-list__icon" src="/media/apps/taktfunke-icon.webp" width="144" height="144" alt="" loading="lazy" decoding="async">
+                        <div>
                             <span class="app-list__name"><a href="https://play.google.com/store/apps/details?id=org.aufner.taktfunke&amp;hl=de">Taktfunke</a></span>
-                            Ein Werkzeug: Ihre eigenen Fotos und Videos laufen zu einem sichtbaren und hörbaren Takt, auf Wunsch mit eigener Musik. Ohne Berechtigungen; die App liest nur, was Sie selbst auswählen.
-                        </li>
-                        <li class="app-list__item">
+                            <p>Ein Werkzeug: Ihre eigenen Fotos und Videos laufen zu einem sichtbaren und hörbaren Takt, auf Wunsch mit eigener Musik. Ohne Berechtigungen; die App liest nur, was Sie selbst auswählen.</p>
+                        </div>
+                    </li>
+                    <li class="app-list__item">
+                        <img class="app-list__icon" src="/media/apps/kaufstunde-icon.webp" width="144" height="144" alt="" loading="lazy" decoding="async">
+                        <div>
                             <span class="app-list__name"><a href="https://play.google.com/store/apps/details?id=org.aufner.kaufstunde&amp;hl=de">Kaufstunde</a></span>
-                            Ein Werkzeug für Erwachsene: Es rechnet jeden Preis in Arbeitsstunden um, mit drei Rechenwegen bis zum echten Stundenlohn nach Pendelzeit und Jobkosten. Auch als <a href="https://kaufstunde.aufner.org/">Web-Version</a> im Browser.
-                        </li>
-                    </ul>
+                            <p>Ein Werkzeug für Erwachsene: Es rechnet jeden Preis in Arbeitsstunden um, mit drei Rechenwegen bis zum echten Stundenlohn nach Pendelzeit und Jobkosten.</p>
+                            <a href="https://kaufstunde.aufner.org/" class="app-list__web">Web-Version<span class="visually-hidden"> von Kaufstunde</span></a>
+                        </div>
+                    </li>
+                </ul>
+            </div>
+        </section>
 
+        <section id="web" class="page-section" aria-labelledby="web-title">
+            <div class="page-section__container page-section__columns">
+                <div>
+                    <h2 id="web-title" class="page-section__title">Kostenlos im Web</h2>
+                    <ul class="web-list web-list--stacked">
+                        <li><a href="https://lernspiele.aufner.org/">Lernspiele</a> Mehr als 30 Übungs- und Erzählspiele für Kinder und Jugendliche, im Browser und ohne Anmeldung.</li>
+                        <li><a href="https://lernmaterial.aufner.org/">Arbeitsblätter</a> Zwei Generatoren für druckfertige A4-Blätter mit Lösungen: „Zählen, Denken, Wahrnehmen“ für 5 bis 8 Jahre und „Beidhändig üben“ ab 6 Jahren. Lizenz CC BY-NC-SA 4.0.</li>
+                        <li><a href="https://github.com/Adrixan/AwesomeDIGGB">Planungen für Digitale Grundbildung</a> Jahres- und Stundenplanungen für die 5. bis 8. Schulstufe zur freien Verwendung.</li>
+                        <li><a href="https://github.com/Adrixan/awesome-cs">Jahresplanung Informatik</a> Materialien für den Informatikunterricht an der AHS.</li>
+                        <li><a href="https://prof.aufner.org/blog/">Blog von Prof. Aufner</a> Beiträge zu digitaler Sicherheit, Informatik und Lernen, mit Quellen.</li>
+                    </ul>
+                </div>
+                <div class="shots shots--two shots--paper">
+                        <img class="shot" src="/media/apps/blatt-bluetenfarben-360.webp" srcset="/media/apps/blatt-bluetenfarben-360.webp 360w, /media/apps/blatt-bluetenfarben-720.webp 720w"
+                            sizes="(min-width: 900px) 270px, 44vw" width="360" height="484" alt="Arbeitsblatt „Blüten zählen und färben“" loading="lazy" decoding="async">
+                        <img class="shot" src="/media/apps/blatt-scheiben-360.webp" srcset="/media/apps/blatt-scheiben-360.webp 360w, /media/apps/blatt-scheiben-720.webp 720w"
+                            sizes="(min-width: 900px) 270px, 44vw" width="360" height="484" alt="Arbeitsblatt „Wer liegt oben?“ mit überlappenden Farbscheiben" loading="lazy" decoding="async">
+                </div>
+            </div>
+        </section>
+
+        <section class="page-section" aria-label="Datenschutz, Support und Rechtliches zu den Apps">
+            <div class="legal-section__container">
+                <div class="legal-section__content">
                     <h2>Offline, ohne Werbung und ohne Tracking</h2>
                     <p>
                         Die Apps haben keine Internet-Berechtigung. Sie enthalten keine Werbung, keine Analyse- oder
@@ -200,13 +304,14 @@
         <div class="footer__container">
             <div class="footer__brand">
                 <span class="footer__logo">Code-<span class="logo__accent">Alongside</span></span>
-                <p class="footer__tagline">Cybersicherheit und KI-Beratung in Graz</p>
+                <p class="footer__tagline">Cybersicherheit, KI und Softwareentwicklung in Graz</p>
             </div>
 
             <nav class="footer__nav" aria-label="Fußzeile: Leistungen">
                 <h2 class="footer__heading">Leistungen</h2>
                 <ul class="footer__list">
-                    <li><a href="/#leistungen" class="footer__link">Sichere KI-Integration</a></li>
+                    <li><a href="/softwareentwicklung.html" class="footer__link">Softwareentwicklung</a></li>
+                    <li><a href="/ki-transformation.html" class="footer__link">KI-Transformation</a></li>
                     <li><a href="/#leistungen" class="footer__link">Informationssicherheit</a></li>
                     <li><a href="/#leistungen" class="footer__link">Strategie &amp; Compliance</a></li>
                     <li><a href="/#leistungen" class="footer__link">vCISO</a></li>
@@ -219,7 +324,7 @@
                 <h2 class="footer__heading">Unternehmen</h2>
                 <ul class="footer__list">
                     <li><a href="/#kontakt" class="footer__link">Kontakt</a></li>
-                    <li><a href="/apps/" class="footer__link" aria-current="page">Apps</a></li>
+                    <li><a href="/apps/" class="footer__link" aria-current="page">Apps &amp; Materialien</a></li>
                 </ul>
             </nav>
 

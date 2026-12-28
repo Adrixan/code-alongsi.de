@@ -8,7 +8,8 @@ const APP_PAGES = [
   '/apps/en/privacy.html',
   '/apps/en/terms.html',
 ];
-const PAGES = ['/', '/impressum.html', '/datenschutz.html', ...APP_PAGES];
+const SERVICE_PAGES = ['/softwareentwicklung.html', '/ki-transformation.html'];
+const PAGES = ['/', ...SERVICE_PAGES, '/impressum.html', '/datenschutz.html', ...APP_PAGES];
 const pageLang = (path) => (path.startsWith('/apps/en/') ? 'en' : 'de');
 const ORIGIN = 'https://code-alongsi.de';
 
@@ -17,15 +18,16 @@ test.describe('Content and behaviour', () => {
   test('headline is present without an eyebrow badge', async ({ page }) => {
     await page.goto('/');
     await expect(page.locator('.hero__badge')).toHaveCount(0);
-    await expect(page.locator('h1')).toHaveText('Cybersicherheit & KI für den heimischen Mittelstand');
+    await expect(page.locator('h1')).toHaveText('Cybersicherheit, KI & Software für den heimischen Mittelstand');
   });
 
-  test('six service cards with four bullets each, secure AI first', async ({ page }) => {
+  test('seven services with four bullets each, the two lead services link to their pages', async ({ page }) => {
     await page.goto('/');
     const cards = page.locator('.service-card');
-    await expect(cards).toHaveCount(6);
-    await expect(page.locator('#service-1-title')).toHaveText('Sichere KI-Integration');
-    for (let i = 0; i < 6; i++) {
+    await expect(cards).toHaveCount(7);
+    await expect(page.locator('.service-card--lead .service-card__title')).toHaveText(['Softwareentwicklung', 'KI-Transformation']);
+    for (const href of SERVICE_PAGES) await expect(page.locator(`.service-card--lead a[href="${href}"]`), href).toHaveCount(1);
+    for (let i = 0; i < 7; i++) {
       await expect(cards.nth(i).locator('.service-card__list li')).toHaveCount(4);
     }
   });
@@ -35,7 +37,7 @@ test.describe('Content and behaviour', () => {
     for (const path of PAGES) {
       await page.goto(path);
       await expect(page.locator('body'), path).not.toContainText(slogans);
-      await expect(page.locator('.footer__tagline'), path).toHaveText('Cybersicherheit und KI-Beratung in Graz');
+      await expect(page.locator('.footer__tagline'), path).toHaveText('Cybersicherheit, KI und Softwareentwicklung in Graz');
     }
     expect(await (await request.get('/llms.txt')).text()).not.toMatch(slogans);
     await page.goto('/');
@@ -247,7 +249,7 @@ test.describe('Bot and AI readiness', () => {
     const org = graph.find((n) => n['@type'] === 'ProfessionalService');
     expect(org.name).toBe('Code-Alongside');
     expect(org.address.addressLocality).toBe('Graz');
-    expect(org.hasOfferCatalog.itemListElement).toHaveLength(6);
+    expect(org.hasOfferCatalog.itemListElement).toHaveLength(7);
     expect(graph.find((n) => n['@type'] === 'WebSite').url).toBe(`${ORIGIN}/`);
   });
 
@@ -278,7 +280,7 @@ test.describe('Bot and AI readiness', () => {
     const context = await browser.newContext({ javaScriptEnabled: false });
     const page = await context.newPage();
     await page.goto('http://127.0.0.1:8080/');
-    await expect(page.locator('.service-card')).toHaveCount(6);
+    await expect(page.locator('.service-card')).toHaveCount(7);
     await expect(page.locator('a[href^="mailto:peter@code-alongsi.de"]')).toBeVisible();
     await context.close();
   });
@@ -289,19 +291,45 @@ test.describe('Apps section (/apps/)', () => {
 
   const APPS = ['Sudoku Grove', 'Lernspiele Kids', 'Lernspiele Teens', 'Venomous Snake',
     'In Memoriam Pascal', 'LinguaFusion', 'The Knots of Alderwick', 'Buchstabenfährte', 'Themetrail',
-    'Taktfunke', 'Kaufstunde'];
-  /** Apps named on the legal pages that are not yet published on Google Play (not on the overview yet). */
-  const IN_REVIEW = ['Handduett'];
+    'Handduett', 'Taktfunke', 'Kaufstunde'];
 
-  test('every page links to /apps/ in the footer, never in the main navigation', async ({ page }) => {
+  test('every page links to /apps/ and both service pages in the main navigation and the footer', async ({ page }) => {
     for (const path of PAGES) {
       await page.goto(path);
-      await expect(page.locator('.footer a[href="/apps/"]'), path).toHaveCount(1);
-      await expect(page.locator('#main-nav a[href^="/apps"]'), path).toHaveCount(0);
+      for (const href of ['/apps/', ...SERVICE_PAGES]) {
+        await expect(page.locator(`.footer a[href="${href}"]`), `${path} ${href}`).toHaveCount(1);
+        await expect(page.locator(`#main-nav a[href="${href}"]`), `${path} ${href}`).toHaveCount(1);
+      }
     }
   });
 
-  test('overview lists the eleven apps, support contact and all legal pages', async ({ page }) => {
+  test('every image carries its real aspect ratio and loads', async ({ page }) => {
+    for (const path of ['/', ...SERVICE_PAGES, '/apps/']) {
+      await page.goto(path);
+      const broken = await page.evaluate(async () => {
+        const images = [...document.querySelectorAll('main img')];
+        for (const img of images) img.loading = 'eager';
+        await Promise.all(images.map((img) => img.decode().catch(() => {})));
+        return images.filter((img) => !img.naturalWidth || !img.hasAttribute('alt')
+          || Math.abs(img.naturalWidth / img.naturalHeight - img.getAttribute('width') / img.getAttribute('height')) > 0.01)
+          .map((img) => img.currentSrc || img.src);
+      });
+      expect(broken, path).toEqual([]);
+    }
+  });
+
+  test('no page scrolls sideways between 320 and 1280 pixels', async ({ page }) => {
+    for (const path of PAGES) {
+      await page.goto(path);
+      await page.evaluate(() => document.fonts.ready);
+      for (const width of [320, 640, 900, 1024, 1280]) {
+        await page.setViewportSize({ width, height: 800 });
+        expect(await page.evaluate(() => document.documentElement.scrollWidth), `${path} at ${width}`).toBeLessThanOrEqual(width);
+      }
+    }
+  });
+
+  test('overview lists the twelve apps, support contact and all legal pages', async ({ page }) => {
     await page.goto('/apps/');
     await expect(page.locator('h1')).toHaveText('Apps von Prof. Aufner');
     await expect(page.locator('.app-list__name')).toHaveText(APPS);
@@ -320,7 +348,8 @@ test.describe('Apps section (/apps/)', () => {
       'Lernspiele Teens': 'org.aufner.lernspiele.teens', 'Venomous Snake': 'org.aufner.lernspiele.snake',
       'In Memoriam Pascal': 'org.aufner.lernspiele.pascal', 'LinguaFusion': 'org.aufner.lernspiele.linguafusion',
       'The Knots of Alderwick': 'org.aufner.lernspiele.alderwick', 'Buchstabenfährte': 'org.aufner.lernspiele.buchstabenfaehrte',
-      'Themetrail': 'org.aufner.lernspiele.themetrail', 'Taktfunke': 'org.aufner.taktfunke',
+      'Themetrail': 'org.aufner.lernspiele.themetrail', 'Handduett': 'org.aufner.lernspiele.handduett', // production 2026-12-28
+      'Taktfunke': 'org.aufner.taktfunke',
       'Kaufstunde': 'org.aufner.kaufstunde', // production 2026-12-22
     };
     expect(Object.keys(PACKAGES)).toEqual(APPS);
@@ -350,9 +379,6 @@ test.describe('Apps section (/apps/)', () => {
       await expect(page.locator('link[rel="alternate"][hreflang="de"]')).toHaveCount(1);
       await expect(page.locator('link[rel="alternate"][hreflang="en"]')).toHaveCount(1);
       for (const app of APPS) await expect(page.locator('main'), app).toContainText(app);
-      // Handduett in review at Google Play since 2026-12-14:
-      // on the legal pages already, on the overview once published.
-      for (const app of IN_REVIEW) await expect(page.locator('main'), app).toContainText(app);
     });
   }
 
